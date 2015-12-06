@@ -6,6 +6,6 @@
 
 - [X] [todo]replace ajax with $http - [4cbd3d](https://github.com/hanaarena/muzzic/commit/4cbd3dd609d489d4bebb10b163aaa85641d54bd8)
 
-- [ ] [todo]封装请求库
+- [X] [todo]封装请求库 - [5b32e2](https://github.com/hanaarena/muzzic/commit/5b32e2813b656511ce4055a60c3089472990a903)
 
 - [ ] [todo]tracking system -> data analyse
